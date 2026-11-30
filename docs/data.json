@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T14:54:17.418Z",
+  "lastUpdated": "2026-11-30T18:05:18.792Z",
   "location": "Ålesund, Norway",
   "totalStores": 35,
   "totalProducts": 80,
@@ -197,11 +197,11 @@
     {
       "productName": "Pepsi Max 0,5 l",
       "brand": "Pepsi",
-      "image": "https://images.oda.com/local_products/3dcd4496-4586-44e9-8d16-8d0e61efbd71.jpg?fit=bounds&format=auto&optimize=medium&width=329&s=0x7a43adc6e380c03cda790023ddcfea07bf854351",
+      "image": "https://images.oda.com/local_products/f54dc63f-b447-4fff-9dfa-e039b22313ba.jpg?fit=bounds&format=auto&optimize=medium&width=329&s=0xe815cd63ee643b43998e13ebcc02dc28b62a8e91",
       "store": "Oda",
       "storeGroup": "ODA_NO",
-      "price": 30.5,
-      "unitPrice": 61,
+      "price": 30.4,
+      "unitPrice": 60.8,
       "unitPriceUnit": "l"
     },
     {
@@ -277,11 +277,11 @@
     {
       "productName": "Pepsi Max Lime 1,5 l",
       "brand": "Pepsi",
-      "image": "https://images.oda.com/local_products/69770a18-f5dc-49b7-b122-987d30507817.jpg?fit=bounds&format=auto&optimize=medium&width=309&s=0x4b1cb1e740103984f55e35ae6697c6613d50b248",
+      "image": "https://images.oda.com/local_products/88543572-2696-400e-9d34-8d6636aaefaa.jpg?fit=bounds&format=auto&optimize=medium&width=309&s=0xa056850158272c51adeef4da5300afd091e85c19",
       "store": "Oda",
       "storeGroup": "ODA_NO",
-      "price": 40.9,
-      "unitPrice": 27.27,
+      "price": 40.5,
+      "unitPrice": 27,
       "unitPriceUnit": "l"
     },
     {
@@ -320,8 +320,8 @@
       "image": "https://images.oda.com/local_products/7a533570-dbe8-4dcd-9bc5-5d21532f5aa4.jpg?fit=bounds&format=auto&optimize=medium&width=276&s=0xf6a2804443e5dcd6af48be34a08e6414890ef807",
       "store": "Oda",
       "storeGroup": "ODA_NO",
-      "price": 43.2,
-      "unitPrice": 28.8,
+      "price": 43.5,
+      "unitPrice": 29,
       "unitPriceUnit": "l"
     },
     {
@@ -585,16 +585,6 @@
       "unitPriceUnit": "stk"
     },
     {
-      "productName": "Pepsi Max 1,5lx6 flaske",
-      "brand": "Pepsi",
-      "image": "https://bilder.ngdata.no/7044615874680/kmh/large.jpg",
-      "store": "SPAR",
-      "storeGroup": "SPAR_NO",
-      "price": 89.9,
-      "unitPrice": 9.99,
-      "unitPriceUnit": "ml"
-    },
-    {
       "productName": "Pepsi Max 12stk x 0,33l, 3,96l",
       "brand": "PEPSI",
       "image": "https://cdcimg.coop.no/rte/RTE2/7044610800066.png",
@@ -610,8 +600,8 @@
       "image": "https://images.oda.com/local_products/e69c9630-5549-470a-a39a-bc54fbb322bd.jpg?fit=bounds&format=auto&optimize=medium&width=810&s=0xac94fef0ec88b9d466e7e5f99ef4e82085a27bc6",
       "store": "Oda",
       "storeGroup": "ODA_NO",
-      "price": 95.7,
-      "unitPrice": 15.95,
+      "price": 95.9,
+      "unitPrice": 15.98,
       "unitPriceUnit": "l"
     },
     {
@@ -743,6 +733,16 @@
       "price": 123.5,
       "unitPrice": null,
       "unitPriceUnit": "stk"
+    },
+    {
+      "productName": "Pepsi Max 1,5lx6 flaske",
+      "brand": "Pepsi",
+      "image": "https://bilder.ngdata.no/7044615874680/kmh/large.jpg",
+      "store": "SPAR",
+      "storeGroup": "SPAR_NO",
+      "price": 129,
+      "unitPrice": 14.33,
+      "unitPriceUnit": "ml"
     },
     {
       "productName": "Pepsi Max boks",
