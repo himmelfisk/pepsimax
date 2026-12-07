@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-12-06T15:03:11.698Z",
+  "lastUpdated": "2026-12-07T18:11:45.248Z",
   "location": "Ålesund, Norway",
-  "totalStores": 35,
+  "totalStores": 36,
   "totalProducts": 80,
   "prices": [
     {
@@ -197,7 +197,7 @@
     {
       "productName": "Pepsi Max 0,5 l",
       "brand": "Pepsi",
-      "image": "https://images.oda.com/local_products/f7dd6104-acc9-4373-b9bd-eb319ebfe8f2.jpg?fit=bounds&format=auto&optimize=medium&width=329&s=0x698867994dc6e767a15b0fbf98f9a844af1b0482",
+      "image": "https://images.oda.com/local_products/52464107-aa7f-4faf-8c22-a078aacac9c1.jpg?fit=bounds&format=auto&optimize=medium&width=329&s=0x01150e13d40f25f60f78f56cba01596f7ba82916",
       "store": "Oda",
       "storeGroup": "ODA_NO",
       "price": 30.5,
@@ -277,7 +277,7 @@
     {
       "productName": "Pepsi Max Lime 1,5 l",
       "brand": "Pepsi",
-      "image": "https://images.oda.com/local_products/f5473050-c6d3-4a3b-ac3c-f9b0f46da0e1.jpg?fit=bounds&format=auto&optimize=medium&width=309&s=0xb56e26adaa9fb44beb0092102e5c421af5cce0cc",
+      "image": "https://images.oda.com/local_products/b391e64d-e45e-41ce-b2be-a46384aedc7a.jpg?fit=bounds&format=auto&optimize=medium&width=309&s=0xf0539cc23f950f0116b93a7be373208543ea57b5",
       "store": "Oda",
       "storeGroup": "ODA_NO",
       "price": 40.5,
@@ -585,6 +585,16 @@
       "unitPriceUnit": "stk"
     },
     {
+      "productName": "Pepsi Max 4 x 1,5L, 6 l",
+      "brand": "Pepsi",
+      "image": "https://images.oda.com/local_products/b61632d4-4608-4da3-a9b0-537eb4b8d08c.jpg?fit=bounds&format=auto&optimize=medium&width=810&s=0x209852f26969ff2927e2e4a11af36c62b0d7ea46",
+      "store": "Oda",
+      "storeGroup": "ODA_NO",
+      "price": 94.9,
+      "unitPrice": 15.82,
+      "unitPriceUnit": "l"
+    },
+    {
       "productName": "Pepsi Max 12stk x 0,33l, 3,96l",
       "brand": "PEPSI",
       "image": "https://cdcimg.coop.no/rte/RTE2/7044610800066.png",
@@ -593,16 +603,6 @@
       "price": 95.7,
       "unitPrice": null,
       "unitPriceUnit": "stk"
-    },
-    {
-      "productName": "Pepsi Max 4 x 1,5L, 6 l",
-      "brand": "Pepsi",
-      "image": "https://images.oda.com/local_products/b61632d4-4608-4da3-a9b0-537eb4b8d08c.jpg?fit=bounds&format=auto&optimize=medium&width=810&s=0x209852f26969ff2927e2e4a11af36c62b0d7ea46",
-      "store": "Oda",
-      "storeGroup": "ODA_NO",
-      "price": 95.9,
-      "unitPrice": 15.98,
-      "unitPriceUnit": "l"
     },
     {
       "productName": "Pepsi Max 12 x 0,33l, 3,96 l",
@@ -814,16 +814,6 @@
       "position": {
         "lat": "62.46836832",
         "lng": "6.29206155"
-      }
-    },
-    {
-      "id": 217,
-      "name": "Joker Kolvikbakken - Ålesund",
-      "group": "JOKER_NO",
-      "address": "Kolvikbakken 28, 6008, Ålesund",
-      "position": {
-        "lat": "62.47232991",
-        "lng": "6.21961977"
       }
     },
     {
@@ -1154,6 +1144,26 @@
       "position": {
         "lat": "62.46724320",
         "lng": "6.11465570"
+      }
+    },
+    {
+      "id": 5859,
+      "name": "Obs BYGG Ålesund",
+      "group": "COOP_OBS_BYGG",
+      "address": "Smibakken 2, 6018 Ålesund",
+      "position": {
+        "lat": "62.47220000",
+        "lng": "6.33758000"
+      }
+    },
+    {
+      "id": 5887,
+      "name": "Obs Stormoa",
+      "group": "COOP_OBS",
+      "address": "Moavegen 1, 6018 Ålesund",
+      "position": {
+        "lat": "62.46658381",
+        "lng": "6.34987740"
       }
     }
   ]
