@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-12-07T18:11:45.248Z",
+  "lastUpdated": "2026-12-08T17:32:41.083Z",
   "location": "Ålesund, Norway",
-  "totalStores": 36,
+  "totalStores": 33,
   "totalProducts": 80,
   "prices": [
     {
@@ -197,7 +197,7 @@
     {
       "productName": "Pepsi Max 0,5 l",
       "brand": "Pepsi",
-      "image": "https://images.oda.com/local_products/52464107-aa7f-4faf-8c22-a078aacac9c1.jpg?fit=bounds&format=auto&optimize=medium&width=329&s=0x01150e13d40f25f60f78f56cba01596f7ba82916",
+      "image": "https://images.oda.com/local_products/e89c25d2-6ec5-4b4b-b55f-fd1298ace077.jpg?fit=bounds&format=auto&optimize=medium&width=329&s=0x9789b861262270cd669918e393620bfb1418b17c",
       "store": "Oda",
       "storeGroup": "ODA_NO",
       "price": 30.5,
@@ -277,7 +277,7 @@
     {
       "productName": "Pepsi Max Lime 1,5 l",
       "brand": "Pepsi",
-      "image": "https://images.oda.com/local_products/b391e64d-e45e-41ce-b2be-a46384aedc7a.jpg?fit=bounds&format=auto&optimize=medium&width=309&s=0xf0539cc23f950f0116b93a7be373208543ea57b5",
+      "image": "https://images.oda.com/local_products/f381f371-3dc9-403f-9b8d-ff7956ad6bf8.jpg?fit=bounds&format=auto&optimize=medium&width=309&s=0x76c1cc37766610ff688f0b7e3cf27f437b641035",
       "store": "Oda",
       "storeGroup": "ODA_NO",
       "price": 40.5,
@@ -964,36 +964,6 @@
       "position": {
         "lat": "62.46226951",
         "lng": "6.36407681"
-      }
-    },
-    {
-      "id": 2590,
-      "name": "Matkroken Vegsund",
-      "group": "MATKROKEN",
-      "address": "Vegsundvegen 25, 6020 Ålesund",
-      "position": {
-        "lat": "62.43552460",
-        "lng": "6.35780150"
-      }
-    },
-    {
-      "id": 2720,
-      "name": "Obs Bygg Ålesund",
-      "group": "COOP_OBS_BYGG",
-      "address": "Smibakken 2, 6018 Ålesund",
-      "position": {
-        "lat": "62.47220000",
-        "lng": "6.33758000"
-      }
-    },
-    {
-      "id": 2749,
-      "name": "Obs Stormoa",
-      "group": "COOP_OBS",
-      "address": "Moaveien 1, 6018 Ålesund",
-      "position": {
-        "lat": "62.46630000",
-        "lng": "6.34963000"
       }
     },
     {
