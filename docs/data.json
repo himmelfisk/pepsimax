@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-12-08T17:32:41.083Z",
+  "lastUpdated": "2026-12-09T19:50:49.987Z",
   "location": "Ålesund, Norway",
-  "totalStores": 33,
+  "totalStores": 32,
   "totalProducts": 80,
   "prices": [
     {
@@ -1094,16 +1094,6 @@
       "position": {
         "lat": "62.47243651",
         "lng": "6.24034343"
-      }
-    },
-    {
-      "id": 5633,
-      "name": "Matkroken Vegsund",
-      "group": "COOP_MARKED",
-      "address": "Vegsundvegen 25, 6020 Ålesund",
-      "position": {
-        "lat": "62.43552460",
-        "lng": "6.35780150"
       }
     },
     {
