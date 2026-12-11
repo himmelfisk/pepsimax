@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-10T21:50:10.004Z",
+  "lastUpdated": "2026-12-11T22:45:03.407Z",
   "location": "Ålesund, Norway",
   "totalStores": 32,
   "totalProducts": 80,
@@ -197,7 +197,7 @@
     {
       "productName": "Pepsi Max 0,5 l",
       "brand": "Pepsi",
-      "image": "https://images.oda.com/local_products/47f834c7-c324-4dca-8150-8795ce4064f9.jpg?fit=bounds&format=auto&optimize=medium&width=329&s=0xad97102e16dca12a03ea58bb04236430fe0cf810",
+      "image": "https://images.oda.com/local_products/81c2b1f1-6c55-4036-acea-65d205765d96.jpg?fit=bounds&format=auto&optimize=medium&width=329&s=0x363a54bf007772f275d09e11599332a4f37aafcc",
       "store": "Oda",
       "storeGroup": "ODA_NO",
       "price": 30.5,
@@ -277,7 +277,7 @@
     {
       "productName": "Pepsi Max Lime 1,5 l",
       "brand": "Pepsi",
-      "image": "https://images.oda.com/local_products/9ac92439-285c-4739-8a11-91abe5f01ec1.jpg?fit=bounds&format=auto&optimize=medium&width=309&s=0x4513eb34d0217bee86efcbd8088142307a6b3069",
+      "image": "https://images.oda.com/local_products/511018df-58bb-4b44-8f28-43a137e0337e.jpg?fit=bounds&format=auto&optimize=medium&width=309&s=0xd241747ef51e88b27696ba9a2a3e8a5abf18ab59",
       "store": "Oda",
       "storeGroup": "ODA_NO",
       "price": 40.5,
@@ -585,16 +585,6 @@
       "unitPriceUnit": "stk"
     },
     {
-      "productName": "Pepsi Max 4 x 1,5L, 6 l",
-      "brand": "Pepsi",
-      "image": "https://images.oda.com/local_products/b61632d4-4608-4da3-a9b0-537eb4b8d08c.jpg?fit=bounds&format=auto&optimize=medium&width=810&s=0x209852f26969ff2927e2e4a11af36c62b0d7ea46",
-      "store": "Oda",
-      "storeGroup": "ODA_NO",
-      "price": 94.9,
-      "unitPrice": 15.82,
-      "unitPriceUnit": "l"
-    },
-    {
       "productName": "Pepsi Max 12stk x 0,33l, 3,96l",
       "brand": "PEPSI",
       "image": "https://cdcimg.coop.no/rte/RTE2/7044610800066.png",
@@ -603,6 +593,16 @@
       "price": 95.7,
       "unitPrice": null,
       "unitPriceUnit": "stk"
+    },
+    {
+      "productName": "Pepsi Max 4 x 1,5L, 6 l",
+      "brand": "Pepsi",
+      "image": "https://images.oda.com/local_products/b61632d4-4608-4da3-a9b0-537eb4b8d08c.jpg?fit=bounds&format=auto&optimize=medium&width=810&s=0x209852f26969ff2927e2e4a11af36c62b0d7ea46",
+      "store": "Oda",
+      "storeGroup": "ODA_NO",
+      "price": 95.9,
+      "unitPrice": 15.98,
+      "unitPriceUnit": "l"
     },
     {
       "productName": "Pepsi Max 12 x 0,33l, 3,96 l",
