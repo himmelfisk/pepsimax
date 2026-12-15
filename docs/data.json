@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T20:46:05.025Z",
+  "lastUpdated": "2026-12-15T00:13:28.064Z",
   "location": "Ålesund, Norway",
   "totalStores": 32,
   "totalProducts": 80,
@@ -197,7 +197,7 @@
     {
       "productName": "Pepsi Max 0,5 l",
       "brand": "Pepsi",
-      "image": "https://images.oda.com/local_products/1fdee2c4-a5dc-4e60-b11d-d4f64d5f5041.jpg?fit=bounds&format=auto&optimize=medium&width=329&s=0x5f76a380e3c676f1effc6fe604ce614d777643a4",
+      "image": "https://images.oda.com/local_products/d451d9e6-61ea-43e1-b83a-c6764a09cd5c.jpg?fit=bounds&format=auto&optimize=medium&width=329&s=0xd48114c57c008bf07baa81dbe127a2bebbd5b73e",
       "store": "Oda",
       "storeGroup": "ODA_NO",
       "price": 30.5,
@@ -277,7 +277,7 @@
     {
       "productName": "Pepsi Max Lime 1,5 l",
       "brand": "Pepsi",
-      "image": "https://images.oda.com/local_products/ff618611-86d8-48cb-9f2d-bd837399a3bb.jpg?fit=bounds&format=auto&optimize=medium&width=309&s=0x2e847ced9f19baef510d950c62bc05b1669876bc",
+      "image": "https://images.oda.com/local_products/12c4fff1-8c35-4ade-8c73-4a26717331f5.jpg?fit=bounds&format=auto&optimize=medium&width=309&s=0x4c2741aab7215ae0686dc8df5625e9e0ec848430",
       "store": "Oda",
       "storeGroup": "ODA_NO",
       "price": 40.5,
