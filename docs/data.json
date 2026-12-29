@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-28T15:23:37.642Z",
+  "lastUpdated": "2026-12-29T14:25:18.004Z",
   "location": "Ålesund, Norway",
   "totalStores": 32,
   "totalProducts": 80,
@@ -197,7 +197,7 @@
     {
       "productName": "Pepsi Max 0,5 l",
       "brand": "Pepsi",
-      "image": "https://images.oda.com/local_products/d65d456d-4aab-4054-9800-cd2126735e4a.jpg?fit=bounds&format=auto&optimize=medium&width=329&s=0xdc6c1fdc026cb9d8ea9486eb2e226f2aff5f2f88",
+      "image": "https://images.oda.com/local_products/853e7dae-a7ca-49cb-a4a2-1adebe0b9d4e.jpg?fit=bounds&format=auto&optimize=medium&width=329&s=0x0c6a298a2df884fbdae203f6f7b7150c6bdfb773",
       "store": "Oda",
       "storeGroup": "ODA_NO",
       "price": 30.5,
@@ -277,7 +277,7 @@
     {
       "productName": "Pepsi Max Lime 1,5 l",
       "brand": "Pepsi",
-      "image": "https://images.oda.com/local_products/29e89888-fb9a-4108-9ecc-ea72300c8483.jpg?fit=bounds&format=auto&optimize=medium&width=309&s=0x69dc2be680a605fe16f8592ed1e436b888f5b5b7",
+      "image": "https://images.oda.com/local_products/8616448a-b945-428e-9518-c8e6089d94a4.jpg?fit=bounds&format=auto&optimize=medium&width=309&s=0x967e342b8eefcbc5122eab82109958719b56a00f",
       "store": "Oda",
       "storeGroup": "ODA_NO",
       "price": 40.5,
@@ -790,7 +790,7 @@
       "image": "https://engrosnett.no/image/kalde-drikker/mineralvann/5101167-5101167.jpg?lb=true&v=638181090410770000",
       "store": "Engrosnett",
       "storeGroup": "ENGROSSNETT_NO",
-      "price": 478.02,
+      "price": 492.36,
       "unitPrice": null,
       "unitPriceUnit": "stk"
     },
@@ -800,7 +800,7 @@
       "image": "https://engrosnett.no/image/mineralvann/814467-814467.jpg?lb=true&v=638181109818930000",
       "store": "Engrosnett",
       "storeGroup": "ENGROSSNETT_NO",
-      "price": 492.03,
+      "price": 506.79,
       "unitPrice": null,
       "unitPriceUnit": "stk"
     }
